@@ -1,0 +1,8 @@
+- [x] Clarify Project Requirements: Red social con usuarios, posts, mensajes privados, varias páginas, backend Node.js/Express, frontend React, base de datos MySQL, interfaz moderna y colorida.
+- [ ] Scaffold the Project
+- [ ] Customize the Project
+- [ ] Install Required Extensions
+- [ ] Compile the Project
+- [ ] Create and Run Task
+- [ ] Launch the Project
+- [ ] Ensure Documentation is Complete
